@@ -19,8 +19,8 @@ Import **01 and 02** (Microtech Gefell M 300 pair on upright piano) and **03** (
 | 100–124 s | Quiet introduction, then pianissimo. Resist raising the noise floor. Check mono around 109 s. A partial near 470 Hz sometimes weakens in mono. Investigate before changing phase or width. |
 | 124–127.513 s | Voice returns over the tail. Preserve the picture end. |
 
-## How we will compare
+## Listening comparison and follow-up
 
-Level-match the old and new prints for tone, then listen at a fixed device volume for speech versus music. Check the encoded result on a phone and AirPods as well as stereo and mono playback. Explain which moments determine input trims, where you leave performance dynamics alone and how you handle a take without speech or without loud playing. Specify defensible integrated and short-term targets, a true-peak ceiling with encoding headroom, tolerances and what the pipeline does when it misses. The old mix measured about −11.1 LUFS-I and −1.18 dBTP. Choose your own targets.
+Level-match the old and new prints for tone, then listen at a fixed device volume for speech versus music. Check the encoded result on a phone and AirPods as well as stereo and mono playback. For the selected engineer in phase two only, explain which moments determine input trims, where you leave performance dynamics alone and how you handle a take without speech or without loud playing. Specify defensible integrated and short-term targets, a true-peak ceiling with encoding headroom, tolerances and what the pipeline does when it misses. The old mix measured about −11.1 LUFS-I and −1.18 dBTP. Choose your own targets.
 
 Use the supplied recordings for this evaluation and project only. Keep them out of public repositories, portfolios and external AI services. AI coding assistants may work on the source code.

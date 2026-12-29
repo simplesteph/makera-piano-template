@@ -1,5 +1,17 @@
 # Makera Piano · Pro Tools automation
 
+## First milestone · paid listening comparison
+
+Three engineers will each receive $150 USD for an independent mix and master of IMG_007. All three are paid for their completed trial. No unpaid audition is requested. Wait for a funded Upwork milestone before starting.
+
+Return one stereo 48 kHz, 24-bit PCM WAV aligned to picture zero through 127.513 s (6,120,624 frames). Keep the timeline intact and suppress the opening sync claps. Use 01, 02 and 03 together. Name the DAW and plug-ins so we can confirm compatibility. Keep your session, settings, process and code private during this stage. No automated render or video is needed for the trial.
+
+Use included Pro Tools plug-ins or tools available free to the client on Apple Silicon Mac. No paid extras, expiring trials or custom Python audio processing. Choose a sound you can reproduce in the automation phase. Submit privately through Upwork.
+
+We will compare the three prints at matched playback loudness for tone, then at their delivered levels for impact. We listen for melody clarity without glare, warmth, natural dynamics, intelligible speech over chords, smooth room tone and mono translation. One engineer will be selected for the separate automation phase. Only that phase requires disclosure and implementation of a repeatable workflow.
+
+## Second phase · selected engineer only
+
 **The commissioned deliverable is a fully working, automated pipeline.** After one-time setup on an Apple Silicon Mac, one command must turn a new Mavis ISO recording into a finished stereo WAV, a picture-preserving MOV and a quality report. The public starter implements media handling and synchronization. The engineer owns the sound, the session, the control code and the tested integration through delivery.
 
 ## Run the starter
@@ -37,6 +49,6 @@ python pipeline.py render "new-take.mov" runs/new-take --profile profile.json
 2. **Render.** Deliver an editable reference session and a reusable clean template. Prefer Pro Tools with included AAX plug-ins. Describe your automation route, e.g. PTSL and session routing, and verify offline recall. Use only approved free alternatives if needed. No new purchases, subscriptions or custom Python EQ, dynamics or mastering. Scripts can analyze, synchronize, orchestrate and drive DAW automation. Work in a new session copy, guard against existing open sessions, close only what the job opened and release the app it launched after success. No manual import, rides, bounce dialogs or export on a normal run.
 3. **Verify.** Render stereo 48 kHz PCM24 from picture zero to picture end. Enforce duration, channel layout, finite levels, true peak, target loudness and mono checks. Report chosen targets, actual LUFS-I, short-term loudness by section, dBTP, flags and actions. Fail visibly on missing plug-ins, invalid inputs or an unsafe bounce. The supplied export helper copies video, checks timing, orientation, colour and encoded picture payload, and verifies that the output has one unchanged stereo print.
 
-## Acceptance
+## Automation acceptance
 
 Read [the listening brief](LISTENING.md). Demonstrate 007, a repeat run and a second compatible take with different gain or timing. Supply automated tests, installation instructions, dependency versions, the session/template, code and a sample report. The automated output is the mix we evaluate. A beautiful hand mix alone cannot pass. All source recordings and production sessions stay out of public Git. Use the hiring platform for proposals. Development moves to private GitHub access after selection.
