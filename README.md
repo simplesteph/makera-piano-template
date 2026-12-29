@@ -1,5 +1,11 @@
 # Makera Piano · Pro Tools automation
 
+I’m an amateur pianist sharing videos of my acoustic upright piano on Makera, my Instagram project. I’d love my Reels to sound as full and clear as the best piano performances I hear on Instagram, using the equipment I already own.
+
+Some videos are just piano. Sometimes I talk to the camera or introduce a piece. Occasionally I speak while playing. IMG_007 puts all three situations in one recording so I can compare mixes. The piano comes first.
+
+[Recording setup and listening guide](LISTENING.md) · Start with the solo piano at 0:25–0:47.
+
 ## First milestone · paid listening comparison
 
 Three engineers will each receive $150 USD for an independent mix and master of IMG_007. All three are paid for their completed trial. No unpaid audition is requested. Wait for a funded Upwork milestone before starting.

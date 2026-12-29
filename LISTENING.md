@@ -1,10 +1,24 @@
-# A piano that sings on small speakers
+# Makera · Acoustic piano for Instagram Reels
 
-The melody should draw the listener in immediately. Keep weight in the left hand and make the right hand easy to follow through chords. On AirPods the previous automatic print is too bright. A louder treble shelf is the wrong direction. Keep the attack rounded, the centre clear and the decay alive. Let pianissimo sound intimate and fortissimo feel bigger than a normal speaking voice. One stereo master should translate to a phone, headphones, full-range speakers and mono.
+I’m an amateur pianist sharing videos of my acoustic upright piano on Makera, my Instagram project. I’d love my Reels to sound as full and clear as the best piano performances I hear on Instagram, using the equipment I already own.
 
-## Files and routing
+Some videos are just piano. Sometimes I talk to the camera or introduce a piece. Occasionally I speak while playing. IMG_007 puts all three situations in one recording so I can compare mixes. The piano comes first.
 
-Import **01 and 02** (Microtech Gefell M 300 pair on upright piano) and **03** (aligned Sennheiser MKE 2 via DJI Mic 2) together at sample zero. The AudioFuse Studio inputs are 1, 2 and 3. All three are unprocessed apart from timeline placement and lav sync, 48 kHz float, 6,120,624 samples each. **04** is the original-timing lav for sync tests. Use only one lav. **05** is the old mix, too bright, for level-matched critique only. **06** is the black-picture MOV for running the code.
+## What I want to hear
+
+Start at 0:25 and listen through 0:47. On an iPhone, can you follow the melody as the chords grow fuller? On AirPods, do the high notes stay sweet when I play harder? The current automatic mix is too bright. I’d like more body in the left hand, a singing melody and a natural sense of space. The loud passage around 1:07 should feel powerful. The quiet playing around 1:44 should still sound delicate.
+
+When I speak, I want my voice to feel close and natural without overwhelming the piano. Listen for room echo, sudden drops in background sound and words getting lost over chords around 1:21–1:25.
+
+## How I record
+
+- Piano L/R — two Microtech Gefell M 300 condenser microphones placed diagonally above the upright, feeding inputs 1 and 2 of an Arturia AudioFuse Studio.
+- Voice — a Sennheiser MKE 2 lavalier plugged into a DJI Mic 2 transmitter. The wireless receiver feeds input 3 of the same AudioFuse.
+- The AudioFuse connects directly to my iPhone over USB-C. Mavis records the three isolated channels at 48 kHz alongside a stereo preview.
+
+For the trial, use WAVs 01, 02 and 03 together from time zero. File 03 already compensates for the wireless delay. File 04 is the original lav for sync checks only. File 05 is the overly bright mix for comparison. File 06 is for automation testing.
+
+The three prepared mono WAVs are unprocessed apart from timeline placement and lav sync. Each has 6,120,624 samples at 48 kHz in 32-bit float. File 06 has black picture and the original isolated channels. Ignore the preview mix.
 
 ## Listen through IMG_007
 
