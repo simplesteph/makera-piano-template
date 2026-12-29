@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.env*
+local/
+runs/
+*.[Mm][Oo][Vv]
+*.[Ww][Aa][Vv]
+*.ptx
+*.ptxt
+*.mp3
+*.mp4
+*.zip

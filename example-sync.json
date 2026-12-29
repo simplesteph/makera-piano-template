@@ -1,0 +1,41 @@
+{
+  "source": {
+    "frames": 6120624,
+    "sample_rate": 48000,
+    "iso_offsets": [
+      2744,
+      2744,
+      2744
+    ],
+    "streams": [
+      2,
+      3,
+      4
+    ]
+  },
+  "timing": {
+    "status": "constant",
+    "advance_samples": 1626,
+    "rate": 0.0,
+    "anchors": [
+      {
+        "time_s": 2.11875,
+        "lag_samples": 1603,
+        "lr_samples": 31,
+        "left_minus_right_db": -6.44219
+      },
+      {
+        "time_s": 3.244937,
+        "lag_samples": 1650,
+        "lr_samples": 66,
+        "left_minus_right_db": -5.19406
+      },
+      {
+        "time_s": 4.202125,
+        "lag_samples": 1626,
+        "lr_samples": 61,
+        "left_minus_right_db": -5.05596
+      }
+    ]
+  }
+}

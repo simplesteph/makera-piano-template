@@ -1,0 +1,14 @@
+{
+  "session": null,
+  "tracks": {"left": null, "right": null, "lav": null, "print": null},
+  "plugins_and_versions": [],
+  "calibration": {
+    "window_seconds": null, "exclusions": null, "stereo_link_policy": null,
+    "speech": null, "piano": null, "overlap": null, "gain_limits_db": null,
+    "attack_release": null, "low_confidence_policy": null
+  },
+  "delivery": {
+    "integrated_lufs_range": null, "short_term_lufs_by_section": null,
+    "max_dbtp": null, "mono_checks": null
+  }
+}
